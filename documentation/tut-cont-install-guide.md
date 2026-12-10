@@ -18,4 +18,4 @@ Clone the present github repository somewhere on your computer. Open the `your-p
 ```
 $ docker compose up
 ```
-This command starts the app. You should see a bunch of logs in the command line. To verify the application is working, head on your browser and type `localhost:8000`. You should see a webpage with a small text. Each refresh should increase the number displayed.
+This command starts the app. You should see a bunch of logs in the command line. To verify the application is working, open `http://localhost:8000` in a browser. You should see a webpage with a small text. Each refresh should increase the number displayed.
