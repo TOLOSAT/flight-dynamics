@@ -27,3 +27,7 @@ The YAML file contains the entire structure of the application : it manages **se
 
 - Services *store and share* persistent data into **volumes**. The Specification describes such a persistent data as a high-level filesystem mount with global options.
 
+Lastly, note that the second line of `compose.yaml` calls for the inclusion of `infra.yaml` which contains the description of the services and volumes required for the application. 
+
+### The `Dockerfile` file
+This file was provided by Docker in the documentation. Refer to the [Docker Website](https://docs.docker.com/reference/dockerfile/) for documentation on how to redact a Dockerfile.
